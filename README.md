@@ -74,12 +74,16 @@ class RuanOliveira:
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="160" src="https://github-readme-stats.shion.dev/api?username=ruan-codes&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=FFD43B&icon_color=3776AB&text_color=c9d1d9" alt="Estatísticas do GitHub de ruan-codes" />
-  <img height="160" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ruan-codes&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=FFD43B&text_color=c9d1d9" alt="Linguagens mais usadas por ruan-codes" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=ruan-codes&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=8257E5&text_color=c9d1d9&include_all_commits=true&count_private=true" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ruan-codes&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ruan-codes&theme=tokyonight&hide_border=true&background=0d1117&stroke=8257E5&ring=a78bfa&fire=a78bfa&currStreakLabel=a78bfa" />
 </div>
 
 ---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3776AB,50:1e3a5f,100:0d1117&height=100&section=footer" width="100%" alt="" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=100&section=footer" width="100%" />
 </div>
